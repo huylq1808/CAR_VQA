@@ -1,0 +1,651 @@
+id,relation,source,head,tail,gate_prob,kappa,tier,verdict
+v0000,xReact,densify_v2,<personx> is in great shape,<personx> is beautiful,0.94208,2.91148,uncertified,wrong
+v0001,isFilledBy,densify_v2,<personx> offer every something,book,0.98121,13.72967,uncertified,correct 
+v0002,xAttr,densify_v2,<personx> is practicing for weeks,<personx> is Determined,0.94785,3.96971,uncertified,correct
+v0003,oEffect,densify_v2,<personx> forgets <persony>'s name,<persony> wonders what their name is,0.97577,10.00399,uncertified,wrong
+v0004,HasProperty,densify_v2,universe,full of both beauty and ugliness,0.97479,9.95731,uncertified,correct
+v0005,xIntent,densify_v2,<personx> decides to order pizza,<personx> wants to be full,0.96422,3.1633,uncertified,correct
+v0006,isFilledBy,cluster_v2,<personx> pick up something,makeup,0.94001,13.25549,uncertified,correct
+v0007,HasSubEvent,cluster_v2,season steak,<personx> over seasoning food,0.94581,7.95155,uncertified,wrong
+v0008,isFilledBy,densify_v2,<personx> brings these something together,ships,0.98359,13.82119,uncertified,correct
+v0009,oEffect,cluster_v2,<personx> ask them out,<persony> wonder if personx will ask her on a date,0.94818,8.46363,uncertified,wrong
+v0010,xReact,densify_v2,<personx> keeps quiet,<personx> is annoyed,0.93936,3.8993,uncertified,correct 
+v0011,oEffect,cluster_v2,<personx> write the letter,<persony> reads letter,0.98808,9.42339,uncertified,correct
+v0012,isFilledBy,densify_v2,<personx> finds something soon,a coat,0.95677,9.7192,uncertified,correct
+v0013,HasProperty,densify_v2,sea,cold,0.98572,9.96764,uncertified,correct
+v0014,xReact,densify_v2,<personx> takes a shortcut,<personx> is worried,0.94844,3.27405,uncertified,correct
+v0015,isFilledBy,densify_v2,<personx> brings these something together,beliefs,0.95083,13.61266,uncertified,correct
+v0016,xAttr,cluster_v2,<personx> is scared the pain will come back,<personx> is traumatized,0.93659,1.63516,uncertified,correct
+v0017,xReact,densify_v2,<personx> closes <personx>'s doors,<personx> is clean,0.94769,1.99037,uncertified,wrong
+v0018,HasProperty,densify_v2,nature,perfect,0.96844,9.67587,uncertified,correct
+v0019,HasProperty,cluster_v2,pie,eaten,0.98699,10.36913,uncertified,wrong
+v0020,oEffect,densify_v2,<personx> retakes the test,<persony> have to grade the test,0.98292,9.47635,uncertified,correct
+v0021,HasProperty,densify_v2,battle,terrible,0.94702,9.86989,uncertified,correct
+v0022,xIntent,cluster_v2,<personx> is like a team member,<personx> wants to be part of a team,0.97799,3.62003,uncertified,correct
+v0023,HasProperty,densify_v2,society,useful to community,0.9389,10.7167,uncertified,wrong
+v0024,xIntent,densify_v2,<personx> adopts one,<personx> wants to have a pet dog,0.96248,3.55967,uncertified,correct
+v0025,xIntent,densify_v2,<personx> studies science,<personx> wants to be educated.,0.96959,3.85757,uncertified,correct
+v0026,isFilledBy,cluster_v2,<personx> buys something expensive,hats,0.99247,13.50863,uncertified,correct
+v0027,oEffect,cluster_v2,He organizes classes and teaches them what things can be recycled and where you recycle them,People learn how to live without things that hurt the earth,0.98614,7.89229,uncertified,correct
+v0028,xReact,cluster_v2,<personx> has many layers of clothing on,<personx> is cozy,0.98359,2.13192,uncertified,correct
+v0029,HasProperty,cluster_v2,knowledge,tangible form of information,0.95074,10.29685,uncertified,wrong
+v0030,xIntent,cluster_v2,<personx> wants to get a good grade,<personx> wants to graduate with honor.,0.97556,3.09267,uncertified,correct
+v0031,HasProperty,densify_v2,natural world,peaceful,0.95581,9.79711,uncertified,correct
+v0032,isFilledBy,cluster_v2,<personx> is holding something,phones,0.99235,13.70223,uncertified,correct
+v0033,xIntent,cluster_v2,<persony> is amused,<personx> wants to fun,0.97312,3.8299,uncertified,wrong
+v0034,xReact,cluster_v2,<persony> is not receptive to <personx>.,<personx> is wanting,0.94718,2.65802,uncertified,wrong
+v0035,isFilledBy,densify_v2,<personx> brings these something together,information,0.9662,13.82178,uncertified,wrong 
+v0036,HasSubEvent,cluster_v2,drive around,need petrol,0.94132,5.97439,uncertified,wrong
+v0037,xIntent,densify_v2,<personx> gives <persony>'s pleasure,<personx> wants to please their partner,0.95208,3.32558,uncertified,correct
+v0038,isFilledBy,densify_v2,<personx> puts something in <persony>'s backpack,a gift,0.96289,12.55298,uncertified,correct
+v0039,isFilledBy,cluster_v2,<personx> obtain something to put in his hair,hairspray,0.99315,8.1018,uncertified,correct
+v0040,isFilledBy,cluster_v2,<personx> wants to stop something from spreading,mold,0.94617,14.32622,uncertified,correct
+v0041,xAttr,cluster_v2,<personx> looks for <persony>,<personx> is waiting,0.93863,2.72918,uncertified,wrong 
+v0042,xIntent,densify_v2,<personx> waters <personx>'s plants,<personx> wants to grow vegetables,0.97936,2.7362,uncertified,correct
+v0043,HasProperty,densify_v2,people,nice hair,0.94998,9.66169,uncertified,wrong 
+v0044,xAttr,densify_v2,<personx> moves far away,<personx> is desperate,0.94805,2.76327,uncertified,correct
+v0045,HasProperty,cluster_v2,drive on the road,driven on highway,0.97768,6.08358,uncertified,wrong 
+v0046,xAttr,cluster_v2,<personx> buy games,<personx> is nerdy,0.94523,3.48342,uncertified,correct 
+v0047,oEffect,cluster_v2,<personx> say mean things to <persony>,<persony> fights back,0.97937,8.64784,uncertified,correct
+v0048,oEffect,cluster_v2,<persony> finishes the race,<persony> GETS PRIZE,0.96485,0.47117,uncertified,wrong
+v0049,xAttr,densify_v2,<personx> corrects <persony>,<personx> is hostile,0.95379,2.93139,uncertified,correct
+v0050,xReact,densify_v2,<personx> couples with <persony> interest,<personx> is joyous,0.93513,2.80987,uncertified,correct
+v0051,HasProperty,densify_v2,nature,bad,0.94745,7.44611,uncertified,wrong 
+v0052,xIntent,cluster_v2,<personx> wants to follow the law,<personx> wants to be obedient,0.98345,2.99488,uncertified,correct
+v0053,oEffect,densify_v2,<personx> buys <persony> drinks,<persony> laughs,0.95887,9.56476,uncertified,correct
+v0054,HasProperty,cluster_v2,have pet,dog in house,0.99946,5.70439,uncertified,wrong
+v0055,oEffect,densify_v2,<personx> increases <persony>'s wealth,<persony> thanks <personx>,0.95106,8.94772,uncertified,correct 
+v0056,isFilledBy,cluster_v2,<personx> gather an item,coins,0.94859,11.69585,uncertified,correct
+v0057,xAttr,densify_v2,<personx> touches <persony> deeply,<personx> is personable,0.93938,3.5379,uncertified,correct
+v0058,HasProperty,cluster_v2,michigan,banking services,0.98984,8.80574,uncertified,wrong
+v0059,oEffect,cluster_v2,<personx> wants to continue his activities in silence,<persony> stays quiet,0.93753,9.60632,uncertified,correct
+v0060,HasProperty,densify_v2,song,recorded on cd,0.93162,10.25884,uncertified,wrong 
+v0061,xAttr,densify_v2,<personx> wants a new purse,<personx> is shopping,0.95279,3.00987,uncertified,wrong 
+v0062,HasSubEvent,cluster_v2,they cuddle,<personx> snuggles,0.98061,5.5422,uncertified,correct
+v0063,oEffect,densify_v2,<personx> reaches for <persony>'s hand,<persony> their hand sweats,0.93881,9.16238,uncertified,correct
+v0064,xAttr,densify_v2,<personx> takes the trip,<personx> is prepared,0.94696,2.87133,uncertified,correct
+v0065,xIntent,cluster_v2,<personx> wants to know me,<personx> wants to know someone,0.95842,4.06144,uncertified,wrong
+v0066,xAttr,densify_v2,<personx> knows every thing,<personx> is cultured,0.96857,2.5463,uncertified,correct 
+v0067,xReact,cluster_v2,<personx> make food,<personx> is stuffed,0.95378,4.13486,uncertified,wrong
+v0068,isFilledBy,cluster_v2,<personx> get something,pumpkins,0.96899,13.5004,uncertified,correct
+v0069,xIntent,cluster_v2,<persony> says you're welcome,<persony> wants to acknowledge thanks,0.98953,2.83904,uncertified,correct
+v0070,HasProperty,densify_v2,cake,white,0.98331,9.05235,uncertified,correct
+v0071,oEffect,densify_v2,<personx> saves <persony>'s something from <personz>'s sins,<persony> thanks <personx>,0.95643,9.19996,uncertified,correct
+v0072,HasProperty,cluster_v2,drive in gridlock,slow,0.98515,9.86468,uncertified,correct
+v0073,xAttr,densify_v2,<personx> gets groceries,<personx> is dutiful,0.93352,2.82952,uncertified,correct
+v0074,isFilledBy,densify_v2,<personx> offer every something,drinks,0.9776,13.97067,uncertified,wrong
+v0075,HasProperty,cluster_v2,water,moisture,0.96053,5.67976,uncertified,wrong
+v0076,isFilledBy,densify_v2,<personx> drives something around town,a car,0.99829,10.87069,uncertified,correct
+v0077,oEffect,densify_v2,<personx> throws something into the air,<persony> see pretty kite flying.,0.98793,9.14569,uncertified,correct
+v0078,HasProperty,cluster_v2,read with,at least few page,0.95301,6.86102,uncertified,wrong
+v0079,xReact,cluster_v2,<personx> cannot write,<personx> is illiterate.,0.95581,3.17376,uncertified,wrong 
+v0080,xIntent,densify_v2,<personx> hits <persony>'s friend,<personx> wants to be mean,0.98902,3.65606,uncertified,correct
+v0081,xReact,densify_v2,<personx> takes the fall,<personx> is despondent,0.9521,2.57608,uncertified,correct
+v0082,xAttr,densify_v2,<personx> graduates from high school,<personx> is responsible,0.97051,3.09065,uncertified,correct
+v0083,xReact,cluster_v2,<personx> wants to put his wallet in his pocket,<personx> is satisfied to reliably store money,0.93913,4.32034,uncertified,correct
+v0084,oEffect,densify_v2,<personx> shakes <persony> by the hand,<persony> *smiles,0.94173,9.54553,uncertified,correct
+v0085,xAttr,densify_v2,<personx> feels relief,<personx> is Relieved,0.95202,3.95815,uncertified,wrong 
+v0086,HasProperty,densify_v2,silk,manufactured in many colors,0.96405,10.51665,uncertified,wrong
+v0087,oEffect,cluster_v2,<personx> set <persony> safe,<persony> settled safe,0.96795,10.05983,uncertified,correct
+v0088,oEffect,cluster_v2,<personx> is charitable,<persony> shows gratitude,0.95695,9.16191,uncertified,correct
+v0089,xReact,densify_v2,<personx> conquers <personx>'s fears,<personx> is empowered,0.97047,2.1629,uncertified,correct
+v0090,HasSubEvent,cluster_v2,power the laptop,powering uses electricity,0.98903,6.55271,uncertified,wrong 
+v0091,HasSubEvent,cluster_v2,cook meal,<personx> might prepare meal,0.96131,7.61216,uncertified,wrong
+v0092,HasProperty,cluster_v2,tenessee,quiet,0.96694,10.17798,uncertified,wrong 
+v0093,xAttr,cluster_v2,<personx> is sociable,<personx> hangs out,0.94692,0.26846,uncertified,wrong
+v0094,xAttr,densify_v2,<personx> tries hard enough,<personx> is Determined,0.93601,4.1233,uncertified,correct
+v0095,HasProperty,densify_v2,life,experienced by living creatures,0.98258,9.98989,uncertified,wrong 
+v0096,xReact,densify_v2,<personx> plays drums,<personx> is excited,0.96025,3.86365,uncertified,correct
+v0097,oEffect,densify_v2,<personx> gets on <persony>'s case,<persony> gets into a fight,0.9533,9.69637,uncertified,correct
+v0098,oEffect,cluster_v2,<personx> gets a commission,<persony> makes money,0.95509,9.29239,uncertified,wrong
+v0099,HasSubEvent,cluster_v2,bread chicken,<personx> heat up oven,0.95634,5.90835,uncertified,wrong
+v0100,xIntent,densify_v2,<personx> laughs together,<personx> wants to everyone to laugh,0.95725,3.47787,uncertified,correct
+v0101,HasSubEvent,cluster_v2,prepare gourmet meal,<personx> use pan,0.94285,5.55556,uncertified,correct
+v0102,HasProperty,cluster_v2,friendship,loving,0.99184,9.93172,uncertified,correct
+v0103,HasSubEvent,cluster_v2,play chess on,placing chess pieces on,0.97811,6.06833,uncertified,correct
+v0104,HasSubEvent,cluster_v2,measure ingrediants,<personx> might prepare meal,0.96658,8.06406,uncertified,wrong
+v0105,oEffect,densify_v2,<personx> grabs <persony>'s shoulders,<persony> screams,0.93054,9.51349,uncertified,correct
+v0106,xReact,densify_v2,<personx> does <personx>'s makeup,<personx> is confident,0.96816,2.80741,uncertified,correct
+v0107,HasProperty,densify_v2,body,produces bile to help digest food,0.993,9.71232,uncertified,wrong
+v0108,xIntent,cluster_v2,<personx> wants to show affection,<personx> wants to be passionate,0.93559,3.47907,uncertified,correct
+v0109,isFilledBy,cluster_v2,<personx> wants to keep something out of the house,cat,0.97173,13.74646,uncertified,correct
+v0110,HasProperty,densify_v2,dog,red and white stripes,0.93134,10.39717,uncertified,wrong
+v0111,xIntent,densify_v2,<personx> gets a new kitten,<personx> wants to adopt a homeless cat,0.96144,3.63405,uncertified,correct
+v0112,HasProperty,densify_v2,abottle,half full or half empty,0.95985,9.55172,uncertified,correct
+v0113,xAttr,cluster_v2,People listen to <personx> and learn,<personx> is knowlegable,0.947,0.65774,uncertified,correct
+v0114,oEffect,densify_v2,<personx> makes <persony>'s laws,<persony> has to pay fines,0.96912,9.58593,uncertified,wrong
+v0115,xAttr,cluster_v2,<personx> wants to do good for others,<personx> is kindhearted,0.94165,3.0526,uncertified,correct
+v0116,HasSubEvent,cluster_v2,cook food,<personx> burning yourself,0.95271,7.97151,uncertified,wrong
+v0117,HasProperty,densify_v2,humanity,active social life,0.97764,8.54335,uncertified,wrong
+v0118,isFilledBy,densify_v2,<personx> throws something into the air,a ball,0.99594,11.18556,uncertified,correct
+v0119,xReact,cluster_v2,<personx> wants to tell another joke,<personx> is happy that they made people laugh,0.94573,4.61506,uncertified,correct
+v0120,oEffect,densify_v2,<personx> avenges <persony>'s brother 's something,<persony> punishment,0.97306,9.22274,uncertified,wrong
+v0121,oEffect,densify_v2,<personx> raises the money,<persony> GET MONEY,0.9328,9.64779,uncertified,correct
+v0122,xReact,densify_v2,<personx> searches high and low,<personx> is disappointed,0.9379,3.93305,uncertified,correct
+v0123,HasSubEvent,cluster_v2,forget to turn off stove,<personx> clean up mess,0.94791,7.55485,uncertified,wrong
+v0124,isFilledBy,densify_v2,<personx> brings these something together,passengers,0.9807,14.20188,uncertified,correct
+v0125,xIntent,densify_v2,<personx> eats something anymore,<personx> wants to eat healthy foods,0.97115,2.84966,uncertified,wrong
+v0126,xAttr,cluster_v2,<personx> get mad,<personx> is belligerent,0.94039,2.96014,uncertified,correct
+v0127,xAttr,cluster_v2,<personx> is Elusive,<personx> is Remote,0.95012,3.2533,uncertified,correct
+v0128,isFilledBy,densify_v2,<personx> offer every something,money,0.99455,12.40901,uncertified,wrong
+v0129,xReact,densify_v2,<personx> isn't paying much attention,<personx> is annoyed,0.9706,3.71798,uncertified,correct
+v0130,oEffect,densify_v2,<personx> asks something for <persony>'s number,<persony> responds,0.95516,9.35807,uncertified,correct
+v0131,HasProperty,cluster_v2,blood,dna,0.99208,6.9947,uncertified,wrong
+v0132,xReact,cluster_v2,<personx> wants to take bath,<personx> is happy to take a bath,0.96628,4.39696,uncertified,correct
+v0133,oEffect,cluster_v2,<persony> wants to get a job.,<persony> starts job,0.98828,6.7754,uncertified,wrong
+v0134,xAttr,densify_v2,<personx> sees <persony>'s husband,<personx> is outgoing,0.93867,3.86959,uncertified,wrong
+v0135,oEffect,cluster_v2,<personx> has no legs.,<persony> put <personx> in a wheelchair,0.99376,0.18097,uncertified,correct
+v0136,xAttr,cluster_v2,<personx> is cautious,<personx> is skittish,0.94234,1.81151,uncertified,correct
+v0137,xReact,cluster_v2,<personx> gets the table ready for dinner,<personx> is contented,0.93146,3.47836,uncertified,correct
+v0138,xAttr,densify_v2,<personx> makes a profile,<personx> is attractive,0.93531,0.54449,uncertified,wrong
+v0139,isFilledBy,densify_v2,<personx> offer every something,food,0.9941,12.90665,uncertified,wrong
+v0140,oEffect,cluster_v2,<persony> gets offered better pay,<persony> gets a paycheck,0.96471,3.29288,uncertified,wrong
+v0141,oEffect,densify_v2,<personx> invites <persony> to come,<persony> accept invatetion,0.97507,10.25516,uncertified,correct
+v0142,oEffect,densify_v2,<personx> keeps the puppy,<persony> adopts the puppy as his/hers too after a while,0.98058,9.46187,uncertified,correct
+v0143,isFilledBy,cluster_v2,<personx> grab the object,the ball,0.98624,10.8367,uncertified,correct
+v0144,xReact,densify_v2,<personx> hurts another something,<personx> is pain,0.93009,3.61487,uncertified,wrong
+v0145,xAttr,densify_v2,<personx> asks the clerk,<personx> is dissatisfied,0.96911,2.73381,uncertified,wrong 
+v0146,xAttr,cluster_v2,<personx> is wild,<personx> is uncontrolled,0.97711,0.86713,uncertified,correct
+v0147,oEffect,densify_v2,<personx> advises <persony>,<persony> thanks <personx>,0.95885,8.65257,uncertified,correct
+v0148,isFilledBy,densify_v2,<personx> finds something,a pan,0.93739,11.13664,uncertified,correct
+v0149,xReact,densify_v2,<personx> makes something at school,<personx> is smug,0.93065,2.28652,uncertified,correct
+v0150,HasSubEvent,cluster_v2,bread chicken,<personx> eating what cook,0.93485,7.5573,uncertified,wrong
+v0151,HasSubEvent,cluster_v2,use oven to cook,<personx> might burn food,0.99123,7.87947,uncertified,wrong
+v0152,isFilledBy,cluster_v2,<personx> wants to buy something,soap,0.98569,14.0949,uncertified,correct
+v0153,isFilledBy,densify_v2,<personx> offer every something,car,0.96351,13.5019,uncertified,correct
+v0154,HasProperty,cluster_v2,farms,potatoes,0.93608,7.39106,uncertified,wrong
+v0155,isFilledBy,densify_v2,<personx> takes something out for a ride,a car,0.99356,11.11504,uncertified,correct
+v0156,xIntent,cluster_v2,<personx> wants to get insurance on their new car,<personx> wants to buy a car,0.98177,2.75721,uncertified,wrong
+v0157,oEffect,densify_v2,<personx> improves <personx>'s performance,<persony> their job is easier,0.93037,8.75179,uncertified,correct
+v0158,xReact,densify_v2,<personx> breaks <personx>'s phone,<personx> is hurt.,0.93178,4.25152,uncertified,correct
+v0159,oEffect,densify_v2,<personx> is selling lemonade,<persony> customers not liking business,0.94278,9.10475,uncertified,wrong
+v0160,oEffect,densify_v2,<personx> expects <personx>'s first baby,<persony> get ready for a baby,0.98492,10.09835,uncertified,correct
+v0161,oEffect,cluster_v2,<personx> research schools,<persony> picks a major,0.98532,7.62542,uncertified,wrong
+v0162,HasSubEvent,cluster_v2,transport oneself to destination,transportation to destination,0.96911,6.15612,uncertified,wrong
+v0163,isFilledBy,densify_v2,<personx> gives something to <persony>'s parents,fruit,0.99012,14.40969,uncertified,correct
+v0164,HasProperty,cluster_v2,book,information,0.96332,8.97914,uncertified,wrong
+v0165,HasProperty,cluster_v2,his diciples,sinners,0.96959,7.26412,uncertified,wrong
+v0166,HasProperty,densify_v2,wound,deadly,0.98134,9.75428,uncertified,correct
+v0167,xReact,cluster_v2,<personx> takes an aspirin,<personx> is healed,0.95272,4.01679,uncertified,wrong
+v0168,xReact,densify_v2,<personx> is first in line,<personx> is bored,0.94634,2.72268,uncertified,correct
+v0169,HasProperty,densify_v2,animal,eaten,0.93646,5.70128,uncertified,wrong
+v0170,HasProperty,cluster_v2,eat,toast for breakfast,0.96351,6.34577,uncertified,wrong
+v0171,isFilledBy,cluster_v2,<personx> wants to transport something,luggage,0.95226,12.7424,uncertified,correct
+v0172,xIntent,densify_v2,<personx> becomes great friends,<personx> wants to make friends,0.93351,3.35421,uncertified,correct
+v0173,xReact,densify_v2,<personx> shoulders the burden,<personx> is overwhelmed,0.97601,2.37901,uncertified,correct
+v0174,xAttr,densify_v2,<personx> shares the soda with others,<personx> is thirsty,0.97484,3.33985,uncertified,wrong 
+v0175,oEffect,cluster_v2,<personx> kisses <persony>'s hand,<persony> reacts to contact,0.93956,9.94203,uncertified,correct
+v0176,xAttr,cluster_v2,<personx> pack their bags,<personx> is moving,0.96036,4.04015,uncertified,wrong
+v0177,xIntent,densify_v2,<personx> faces <persony>'s fear,<personx> wants to be strong,0.95868,2.81164,uncertified,correct
+v0178,xReact,cluster_v2,<personx> ask questions,<personx> is aware,0.97461,2.07689,uncertified,wrong
+v0179,HasProperty,densify_v2,clam,found in aquarium,0.96108,10.84984,uncertified,wrong
+v0180,xAttr,densify_v2,<personx> forces <persony> back,<personx> is unfriendly,0.93154,2.97713,uncertified,correct
+v0181,xReact,densify_v2,<personx> challenges <persony>'s friend to a race,<personx> is upset,0.93951,3.71731,uncertified,wrong
+v0182,xIntent,densify_v2,<personx> pulls an all nighter,<personx> wants to be alert,0.94242,3.43538,uncertified,wrong
+v0183,HasProperty,densify_v2,humanity,too passive,0.94716,9.09312,uncertified,wrong
+v0184,HasProperty,cluster_v2,satchel,papers,0.93843,5.68918,uncertified,wrong
+v0185,isFilledBy,densify_v2,<personx> gives something to <persony>'s parents,meat,0.97183,13.99328,uncertified,correct
+v0186,xAttr,cluster_v2,<personx> congratulated,<personx> is expectant,0.94551,1.66035,uncertified,wrong
+v0187,xReact,cluster_v2,<personx> is slow,<personx> is impatient,0.97229,3.39215,uncertified,wrong
+v0188,isFilledBy,densify_v2,<personx> offer every something,chairs,0.95434,13.51832,uncertified,wrong
+v0189,isFilledBy,densify_v2,<personx> buys something for cheap,a book,0.97904,12.63855,uncertified,correct
+v0190,oEffect,densify_v2,<personx> places <persony>'s lips,<persony> is making love,0.93541,0.15866,uncertified,wrong
+v0191,oEffect,cluster_v2,<personx> Find someone to play with.,<persony> catch the ball,0.94441,9.23,uncertified,wrong
+v0192,HasSubEvent,cluster_v2,Sit in,person to seat,0.95629,6.10473,uncertified,wrong
+v0193,oEffect,cluster_v2,<personx> doesn't have a car to drive to get a tire.,<persony> tire dealership has one less tire,0.97167,10.23669,uncertified,wrong
+v0194,isFilledBy,densify_v2,<personx> gives something to <persony>'s parents,gift cards,0.98004,13.67871,uncertified,correct
+v0195,xReact,cluster_v2,<persony> wants to hold <personx> close,<personx> is comforted.,0.98904,4.45875,uncertified,correct
+v0196,isFilledBy,densify_v2,<personx> also gave <persony> something,currency,0.96533,14.35946,uncertified,correct
+v0197,HasProperty,cluster_v2,a purse,cash,0.95432,8.08024,uncertified,wrong
+v0198,xReact,densify_v2,<personx> provides <persony> opportunity,<personx> is thankful,0.9438,2.79902,uncertified,wrong
+v0199,oEffect,densify_v2,<personx> accepts <personx>'s diploma,<persony> claps,0.95082,9.25001,uncertified,correct
+v0200,xAttr,cluster_v2,<personx> wants to close window,<personx> is freezing,0.95554,3.02547,uncertified,wrong
+v0201,xReact,densify_v2,<personx> burns the midnight oil,<personx> is late,0.96983,1.48752,uncertified,wrong
+v0202,xReact,cluster_v2,<personx> wants to take it home,<personx> is anxious to use it,0.93413,3.54516,uncertified,correct
+v0203,HasProperty,densify_v2,war,tragic,0.9692,9.6136,uncertified,correct
+v0204,oEffect,cluster_v2,<personx> hire a new employee,<persony> learns new skills,0.98948,8.92829,uncertified,correct
+v0205,xAttr,densify_v2,<personx> leaves the party,<personx> is dissatisfied,0.93716,2.19617,uncertified,wrong
+v0206,isFilledBy,densify_v2,<personx> brings these something together,convention,0.94223,13.58801,uncertified,wrong
+v0207,isFilledBy,cluster_v2,<persony> receive something,cheese,0.97379,13.96882,uncertified,correct
+v0208,oEffect,cluster_v2,<persony> receives details from <personx>,<persony> receives information from <personx>,0.97895,8.04908,uncertified,wrong
+v0209,HasProperty,densify_v2,people,satisfied with professional life,0.94315,8.85707,uncertified,wrong
+v0210,xAttr,densify_v2,<personx> has nothing else to do,<personx> is done,0.97347,1.94294,uncertified,wrong
+v0211,xIntent,cluster_v2,<personx> search around for which financial institution he wants,<personx> wants to have more banking options,0.96909,3.43315,uncertified,correct
+v0212,xReact,cluster_v2,<personx> wants to helpful to persony,<personx> is happy to help,0.93373,4.25103,uncertified,correct
+v0213,HasProperty,cluster_v2,maryland,sand at beach,0.93264,6.43192,uncertified,wrong
+v0214,isFilledBy,cluster_v2,<personx> wants to get better acquainted with something.,dog,0.93869,13.89924,uncertified,correct
+v0215,xIntent,densify_v2,<personx> takes something to japan,<personx> wants to see the world,0.96114,3.20377,uncertified,correct
+v0216,isFilledBy,cluster_v2,<personx> get something to shoot the bull with,a gun.,0.98266,6.24001,uncertified,wrong
+v0217,oEffect,cluster_v2,<persony> lies too much.,<personx> does not believe <persony>,0.94157,3.96315,uncertified,correct
+v0218,isFilledBy,cluster_v2,<personx> wants to eat something,tacos,0.97924,10.78799,uncertified,correct
+v0219,HasProperty,densify_v2,water,cool,0.96555,10.52441,uncertified,correct
+v0220,xIntent,densify_v2,<personx> starts to get better,<personx> wants to get better.,0.94569,3.52006,uncertified,wrong
+v0221,HasProperty,densify_v2,drink,containing beverages like cola and beer,0.96039,6.89911,uncertified,wrong
+v0222,xAttr,cluster_v2,<personx> wants to rake up the excess grass,<personx> is Clean,0.93154,3.94351,uncertified,correct
+v0223,HasProperty,densify_v2,tennis,good,0.9422,9.90864,uncertified,correct
+v0224,xIntent,cluster_v2,<personx> decided to take a nap.,<personx> wants to be relax,0.93152,3.6603,uncertified,correct
+v0225,oEffect,densify_v2,<personx> serves the food,<persony> taste of the food is not good.,0.96921,9.00849,uncertified,wrong
+v0226,isFilledBy,cluster_v2,<personx> throws something in the river,rabbits,0.95712,13.50842,uncertified,correct
+v0227,HasProperty,cluster_v2,dishwasher,found in kitchen,0.93038,10.62778,uncertified,wrong
+v0228,xAttr,densify_v2,<personx> squeals with joy,<personx> is jovial,0.93391,2.46034,uncertified,correct
+v0229,xAttr,densify_v2,<personx> meets a beautiful woman,<personx> is approachable,0.95872,3.45149,uncertified,wrong
+v0230,HasProperty,densify_v2,water,both cold and wet,0.96892,10.63251,uncertified,correct
+v0231,xIntent,densify_v2,<personx> changes <persony> clothes,<personx> wants to clean clothes,0.97614,3.24805,uncertified,correct
+v0232,HasSubEvent,cluster_v2,add salt to dish,<personx> burn food,0.95313,8.28311,uncertified,wrong 
+v0233,xReact,densify_v2,<personx> drives around <personx>'s neighborhood,<personx> is energized,0.93814,3.3544,uncertified,correct
+v0234,xIntent,cluster_v2,<personx> wants to become better at playing,<personx> wants to get good at something,0.9575,3.5216,uncertified,wrong
+v0235,HasProperty,cluster_v2,shoot,shot from gun,0.94115,9.70111,uncertified,wrong
+v0236,HasProperty,cluster_v2,engine to power wheels,one kind of vehicle,0.93198,7.48686,uncertified,wrong
+v0237,xReact,densify_v2,<personx> finally fell,<personx> is pain,0.94218,3.64519,uncertified,wrong
+v0238,oEffect,cluster_v2,<personx> wants to welcome X's boyfriend,<persony> boyfriend comes over,0.96106,9.61138,uncertified,wrong
+v0239,xAttr,densify_v2,<personx> studies every night,<personx> is interested,0.93875,1.89675,uncertified,wrong
+v0240,xAttr,cluster_v2,<personx> Was alone,<personx> is quiet,0.94677,3.22975,uncertified,wrong
+v0241,xIntent,cluster_v2,<personx> is excited to see in twenty/twenty vision,<personx> wants to see clearly,0.94464,3.48268,uncertified,correct
+v0242,oEffect,densify_v2,<personx> catches the thief,They run away.,0.95342,4.47578,uncertified,wrong
+v0243,HasProperty,cluster_v2,vodka,liquor,0.97795,7.67829,uncertified,wrong
+v0244,HasProperty,densify_v2,world,empty,0.99143,9.45044,uncertified,wrong
+v0245,HasSubEvent,cluster_v2,read along with the teacher,reading together,0.95043,6.36622,uncertified,wrong
+v0246,xIntent,densify_v2,<personx> throws it at <persony>,<personx> wants to punch,0.9451,2.68927,uncertified,wrong
+v0247,isFilledBy,densify_v2,<personx> helps something with problems,chickens,0.95749,13.91882,uncertified,correct
+v0248,HasProperty,densify_v2,people,able to care for themselves,0.94573,10.78732,uncertified,wrong
+v0249,isFilledBy,cluster_v2,<personx> acquire something valuable,ring,0.98621,13.00714,uncertified,wrong
+v0250,oEffect,cluster_v2,<personx> handcuffs,<persony> could not escape,0.95129,9.82156,uncertified,correct
+v0251,oEffect,cluster_v2,<persony> has time for other things,<persony> has less stress,0.94687,3.26748,uncertified,wrong
+v0252,HasProperty,cluster_v2,hero,character,0.96358,7.84428,uncertified,wrong
+v0253,xIntent,cluster_v2,<personx> go on missions,<personx> wants to be of use to society,0.95679,2.75343,uncertified,correct
+v0254,xAttr,cluster_v2,<personx> gets into an accident,<personx> is unaware,0.96031,3.62801,uncertified,wrong
+v0255,HasSubEvent,cluster_v2,stay inside house,sleep most of time,0.98893,5.9095,uncertified,wrong
+v0256,oEffect,densify_v2,<personx> gets something on <personx>'s phone,someone gets a phone call,0.93405,4.21454,uncertified,wrong
+v0257,xIntent,densify_v2,<personx> goes everywhere,<personx> wants to see foreign lands,0.95651,3.01838,uncertified,correct
+v0258,xReact,cluster_v2,<personx> starts training,<personx> is like an athlete.,0.93061,4.39307,uncertified,wrong
+v0259,xAttr,densify_v2,<personx> gives <persony> a look,<personx> is skeptical,0.96603,2.87214,uncertified,correct
+v0260,xAttr,densify_v2,<personx> really miss <persony>,<personx> is nostalgic,0.96459,0.5834,uncertified,correct
+v0261,HasProperty,cluster_v2,pigs,meat,0.9966,7.48705,uncertified,wrong
+v0262,oEffect,cluster_v2,<personx> take her with him,<persony> enjoys the date,0.95262,9.12854,uncertified,correct
+v0263,isFilledBy,cluster_v2,<personx> wants to pick up something,flowers,0.95755,14.44294,uncertified,correct
+v0264,xReact,densify_v2,<personx> learns another something,<personx> is accomplished.,0.93095,4.25167,uncertified,correct
+v0265,xIntent,densify_v2,<personx> has a dinner party,<personx> wants to have some company,0.9492,3.35882,uncertified,correct
+v0266,HasSubEvent,cluster_v2,brown chicken in skillet,<personx> clean up kitchen,0.96401,7.68372,uncertified,wrong
+v0267,xAttr,densify_v2,<personx> struggles financially,<personx> is irresponsible,0.96814,4.09681,uncertified,correct
+v0268,xIntent,cluster_v2,<personx> is mean,<personx> wants to aggresive,0.93174,3.14864,uncertified,wrong
+v0269,oEffect,densify_v2,<personx> buys <persony>'s lunch,<persony> becomes full,0.958,9.27694,uncertified,correct
+v0270,xReact,densify_v2,<personx> pushes <persony>'s something back,<personx> is unhappy,0.9636,3.6671,uncertified,correct
+v0271,xReact,cluster_v2,<personx> is entangled,<personx> is hopeless,0.93868,2.37972,uncertified,correct
+v0272,xReact,cluster_v2,<personx> wants to money,<personx> is richer,0.94523,4.01833,uncertified,wrong
+v0273,xIntent,cluster_v2,<persony> wants to punch personx,<personx> wants to be a jerk,0.94146,3.02878,uncertified,wrong
+v0274,xIntent,densify_v2,<personx> watches fireworks,<personx> wants to be festive,0.94786,3.76566,uncertified,correct
+v0275,xReact,densify_v2,<personx> applies for the job,<personx> is eager,0.96246,2.34011,uncertified,correct
+v0276,HasSubEvent,cluster_v2,He suffers,<personx> sadness,0.97225,5.88841,uncertified,wrong
+v0277,HasSubEvent,cluster_v2,person sweats,<personx> heart is pumping harder,0.98265,6.46825,uncertified,wrong
+v0278,xIntent,densify_v2,<personx> tears open the package,<personx> wants to open it,0.97461,3.31562,uncertified,correct
+v0279,xReact,cluster_v2,<persony> didn't tell <personx> where they lived.,<personx> is lost.,0.93289,3.92852,uncertified,correct
+v0280,isFilledBy,cluster_v2,<personx> pick up something,trash,0.99421,12.95885,uncertified,correct
+v0281,xReact,cluster_v2,<personx> is dependent,<personx> is wanting,0.96422,1.95572,uncertified,wrong
+v0282,oEffect,densify_v2,<personx> gives something to <persony>'s son,<persony> smiles,0.95016,9.65517,uncertified,correct
+v0283,xReact,densify_v2,<personx> grinds for a week,<personx> is pressured,0.94816,1.90362,uncertified,correct
+v0284,xReact,cluster_v2,<personx> wants to an event to be over.,<personx> is glad its over.,0.93099,4.13551,uncertified,correct
+v0285,HasSubEvent,cluster_v2,cook dinner,<personx> use spices,0.98936,7.05606,uncertified,correct
+v0286,HasSubEvent,cluster_v2,measure ingredients,<personx> stir,0.95976,7.57649,uncertified,wrong
+v0287,xReact,densify_v2,<personx> asks if <persony> could help,<personx> is content,0.94585,3.80941,uncertified,correct
+v0288,HasProperty,cluster_v2,belong to,convenient to own,0.94097,10.75456,uncertified,wrong
+v0289,isFilledBy,cluster_v2,<personx> see something on the ground,cherries,0.99276,13.66278,uncertified,correct
+v0290,xIntent,densify_v2,<personx> studies for <personx>'s test,<personx> wants to graduate.,0.97169,2.80418,uncertified,correct
+v0291,HasProperty,cluster_v2,oranges,peppers,0.9365,7.19395,uncertified,wrong
+v0292,HasProperty,cluster_v2,detonate,meant to explode,0.95239,10.4384,uncertified,wrong
+v0293,xIntent,cluster_v2,<personx> wants to buy it before it sells out,<personx> wants to own something,0.97546,3.47409,uncertified,correct
+v0294,isFilledBy,cluster_v2,<personx> miss having something,cash,0.98618,12.8569,uncertified,correct
+v0295,xIntent,cluster_v2,<personx> passes the class,<personx> wants to pass a class,0.96047,3.99407,uncertified,wrong
+v0296,xAttr,cluster_v2,<personx> follows the rule,<personx> is Moral,0.93826,4.07662,uncertified,correct
+v0297,isFilledBy,densify_v2,<personx> brings these something together,crowds,0.93084,14.13135,uncertified,correct
+v0298,oEffect,cluster_v2,<persony> is smarter,<persony> gains skill,0.94486,4.8367,uncertified,wrong
+v0299,xReact,cluster_v2,<personx> is upset,<personx> is very sad,0.94313,4.00421,uncertified,wrong 
+v0300,oEffect,cluster_v2,<persony> wants to study,<personx> tutors,0.93882,5.93891,uncertified,correct
+v0301,isFilledBy,cluster_v2,<personx> sends something to someone,cookies,0.99042,13.0737,uncertified,correct
+v0302,HasSubEvent,cluster_v2,brown chicken in skillet,<personx> wash up,0.95718,7.90616,uncertified,wrong
+v0303,xIntent,densify_v2,<personx> watches videos online,<personx> wants to watch netflix,0.93005,3.5726,uncertified,correct
+v0304,oEffect,cluster_v2,<persony> get shelter and food.,<persony> have food to eat and place to stay,0.95542,3.98138,uncertified,wrong
+v0305,HasSubEvent,cluster_v2,cook foods,<personx> oven explodes,0.9402,8.12456,uncertified,wrong
+v0306,xIntent,cluster_v2,<personx> set a goal,<personx> wants to achieve things in life,0.94036,3.23494,uncertified,correct
+v0307,isFilledBy,cluster_v2,<personx> something not to work anymore,buses,0.98143,13.16417,uncertified,wrong
+v0308,HasProperty,densify_v2,semen,created in testicles,0.97614,10.91172,uncertified,wrong
+v0309,xIntent,cluster_v2,<personx> choose a church to pray,<personx> wants to pray,0.98211,2.97185,uncertified,correct
+v0310,isFilledBy,densify_v2,<personx> helps something with problems,pigs,0.93386,14.07266,uncertified,correct
+v0311,oEffect,cluster_v2,<persony> Steps on something and hurts feet,<persony> loses his shoes,0.98471,2.64829,uncertified,wrong
+v0312,HasProperty,cluster_v2,drink to get drunk,harmful,0.97709,10.34444,uncertified,correct
+v0313,xAttr,cluster_v2,<personx> arrives at destination,<personx> is motivated,0.96817,3.07856,uncertified,wrong
+v0314,oEffect,cluster_v2,<persony> Finds the bag,<persony> Returns the bag,0.98664,1.45251,uncertified,wrong
+v0315,xAttr,cluster_v2,<personx> wants to hurt <persony>,<personx> is bully,0.93461,3.96531,uncertified,correct
+v0316,xReact,densify_v2,<personx> gives <persony> a gift card,<personx> is grateful,0.97536,3.38297,uncertified,wrong
+v0317,isFilledBy,cluster_v2,<personx> be watching something for a while,bird,0.98128,12.08742,uncertified,correct
+v0318,xAttr,cluster_v2,<persony> agrues a different opinion,<personx> is Opinionated,0.94426,4.1278,uncertified,wrong
+v0319,xReact,cluster_v2,<personx> is anguished,<personx> is in a lot of pain,0.93123,2.33624,uncertified,correct
+v0320,oEffect,densify_v2,<personx> putts <persony> to death,<persony> dies,0.98821,9.13511,uncertified,correct
+v0321,HasProperty,densify_v2,plastic,recycled,0.98029,10.33531,uncertified,wrong
+v0322,isFilledBy,cluster_v2,<personx> wants to sell something,a car,0.98383,10.60985,uncertified,correct
+v0323,oEffect,densify_v2,<personx> slices <persony>,<persony> needs a bandaid,0.96878,9.67965,uncertified,correct
+v0324,xAttr,densify_v2,<personx> starts something today,<personx> is daring,0.95358,3.44836,uncertified,wrong
+v0325,xAttr,cluster_v2,<personx> repeat favorite actions,<personx> is habitual,0.94663,3.05445,uncertified,correct
+v0326,xIntent,densify_v2,<personx> is having so much fun,<personx> wants to party,0.96148,2.84249,uncertified,wrong
+v0327,xAttr,cluster_v2,<personx> is motivator,<personx> is has leadership abilities,0.93013,1.61654,uncertified,correct
+v0328,HasProperty,cluster_v2,drink in enormous amounts,addictive,0.96123,10.53382,uncertified,correct
+v0329,HasProperty,cluster_v2,crash,destructive,0.9659,10.356,uncertified,correct
+v0330,xAttr,cluster_v2,<personx> plots to steal all the money,<personx> is scheming,0.96863,2.54914,uncertified,correct
+v0331,xReact,densify_v2,<personx> classifies something into categories,<personx> is sad,0.93259,3.85274,uncertified,wrong
+v0332,xIntent,cluster_v2,<personx> writes a paper,<personx> wants to be efficient,0.96046,3.43914,uncertified,wrong
+v0333,HasProperty,cluster_v2,story,been written by author,0.98205,9.59255,uncertified,wrong
+v0334,HasProperty,cluster_v2,apartments,rooms,0.95041,6.27319,uncertified,wrong
+v0335,xReact,densify_v2,<personx> drops a hint,<personx> is disappointed,0.94032,3.91433,uncertified,wrong
+v0336,xReact,cluster_v2,<personx> onx goes to a new school,<personx> is nervous about making friends,0.93196,3.81866,uncertified,correct
+v0337,HasProperty,cluster_v2,big cities,streets,0.94538,8.34362,uncertified,wrong
+v0338,xAttr,cluster_v2,<personx> feels reckless,<personx> is flighty,0.94382,2.69644,uncertified,correct
+v0339,xAttr,cluster_v2,<personx> is gabby,<personx> is long-winded,0.9343,1.67039,uncertified,correct
+v0340,oEffect,densify_v2,<personx> comes into <persony>'s life,<persony> Learns about <personx>.,0.96518,10.14273,uncertified,correct
+v0341,oEffect,cluster_v2,<persony> is scared,<persony> runs and hides,0.98598,0.67974,uncertified,wrong
+v0342,xAttr,densify_v2,<personx> gains <persony> appreciation,<personx> is ambitious,0.93914,3.67904,uncertified,wrong
+v0343,oEffect,cluster_v2,<personx> becomes grateful to personY,<persony> gets a thank you,0.98198,9.52899,uncertified,correct
+v0344,xAttr,cluster_v2,<personx> refuses to apologize,<personx> is toxic,0.94081,3.48751,uncertified,correct
+v0345,isFilledBy,densify_v2,<personx> brings these something together,buildings,0.9752,13.9418,uncertified,correct
+v0346,HasProperty,cluster_v2,dessert,sweet,0.97663,10.3011,uncertified,correct
+v0347,xReact,densify_v2,<personx> eats <persony> food,<personx> is complete,0.9611,3.8066,uncertified,wrong
+v0348,oEffect,cluster_v2,<personx> teaches a subject,<persony> gets an education,0.99076,9.0817,uncertified,correct
+v0349,HasProperty,densify_v2,society,self interested,0.97699,9.2122,uncertified,correct
+v0350,isFilledBy,densify_v2,<personx> offer every something,tickets,0.93654,13.19683,uncertified,wrong
+v0351,HasProperty,cluster_v2,snow,effect of partially blocking sunlight,0.97845,9.66164,uncertified,wrong
+v0352,isFilledBy,cluster_v2,<personx> pick something up,bananas,0.99256,13.37308,uncertified,correct
+v0353,isFilledBy,densify_v2,<personx> also gave <persony> something,seeds,0.93204,14.83998,uncertified,correct
+v0354,xReact,densify_v2,<personx> costs a lot of money,<personx> is broke,0.97393,3.48602,uncertified,wrong
+v0355,isFilledBy,cluster_v2,<personx> wants to hand me something,receipt,0.95293,14.55396,uncertified,correct
+v0356,xIntent,densify_v2,<personx> recently visited something,<personx> wants to experience,0.96253,3.49895,uncertified,correct
+v0357,xAttr,densify_v2,<personx> finishes <personx>'s paper,<personx> is done,0.94064,2.07638,uncertified,wrong
+v0358,isFilledBy,cluster_v2,<personx> fill cup with something,donuts,0.97703,13.65659,uncertified,correct
+v0359,xIntent,densify_v2,<personx> takes a boat,<personx> wants to go to the lake,0.93127,3.08149,uncertified,correct
+v0360,xReact,cluster_v2,<personx> is in a hurry,<personx> is hurried,0.98099,1.89596,uncertified,wrong
+v0361,xReact,densify_v2,<personx> swims in the pool,<personx> is soaked,0.96346,2.38944,uncertified,wrong
+v0362,xReact,cluster_v2,<personx> wants to calm down,<personx> is still nervous,0.9324,1.93716,uncertified,correct 
+v0363,HasProperty,densify_v2,president,corrupt,0.95166,6.53798,uncertified,correct
+v0364,xAttr,cluster_v2,<personx> went to the mall,<personx> is shopping,0.95307,3.62476,uncertified,wrong
+v0365,isFilledBy,cluster_v2,<personx> wants to produce something,pictures,0.96017,13.36552,uncertified,correct
+v0366,xAttr,cluster_v2,<personx> is doomed,<personx> is dumb,0.95854,3.39712,uncertified,wrong 
+v0367,isFilledBy,cluster_v2,<personx> obtain something to put in his hair,hairclips,0.96221,11.00413,uncertified,correct
+v0368,oEffect,densify_v2,<personx> moves <persony>'s arms,<persony> must get their arms back eventually,0.96036,10.30995,uncertified,wrong
+v0369,isFilledBy,cluster_v2,<personx> spot something,fire,0.93786,13.95754,uncertified,correct
+v0370,xAttr,densify_v2,<personx> finds the source of the smell,<personx> is keen,0.93288,3.28934,uncertified,correct
+v0371,xAttr,cluster_v2,<personx> is Mad,<personx> Yells,0.97649,0.45166,uncertified,wrong
+v0372,xAttr,densify_v2,<personx> meets <persony> at the door,<personx> is cordial,0.93429,2.55298,uncertified,correct
+v0373,isFilledBy,cluster_v2,<personx> scoop something up,dirt,0.99575,12.74163,uncertified,correct
+v0374,xReact,cluster_v2,<persony> becomes friends,<personx> is well liked,0.93037,3.26042,uncertified,wrong
+v0375,xAttr,densify_v2,<personx> wonders why <persony> was single,<personx> is alone,0.96999,2.19793,uncertified,wrong
+v0376,isFilledBy,densify_v2,<personx> gets something recently,a phone,0.99242,9.92309,uncertified,correct
+v0377,xIntent,densify_v2,<personx> takes first place,<personx> wants to win a prize,0.96528,2.80185,uncertified,correct
+v0378,xReact,cluster_v2,<personx> is humorous,<personx> is like a comic,0.94253,4.14954,uncertified,wrong 
+v0379,HasSubEvent,cluster_v2,Stay up late,waking up in morning,0.98778,6.88219,uncertified,wrong
+v0380,xIntent,cluster_v2,<personx> go out,<personx> wants to meet someone new,0.96977,2.88177,uncertified,correct
+v0381,HasProperty,densify_v2,people,orgasms,0.95426,10.36502,uncertified,wrong
+v0382,xIntent,densify_v2,<personx> takes the ball,<personx> wants to take the ball,0.96762,3.70192,uncertified,wrong
+v0383,xReact,densify_v2,<personx> is an hour away,<personx> is alone,0.93677,2.39484,uncertified,wrong
+v0384,HasSubEvent,cluster_v2,learn about world,learning about geography,0.94714,6.1168,uncertified,correct
+v0385,xIntent,cluster_v2,<personx> lets <persony> in and gets them a drink,<personx> wants to persony to feel welcomed,0.95444,3.88725,uncertified,correct
+v0386,xReact,cluster_v2,<personx> can't catch the bug.,<personx> is immune.,0.95597,1.83784,uncertified,wrong
+v0387,xReact,densify_v2,<personx> challenges <persony>'s friend to a race,<personx> is defeated,0.94016,4.16338,uncertified,wrong
+v0388,isFilledBy,densify_v2,<personx> gets something to college,a car,0.98032,9.87715,uncertified,correct
+v0389,xAttr,cluster_v2,<personx> celebrates victory,<personx> is jovial,0.93477,2.62396,uncertified,correct
+v0390,xAttr,densify_v2,<personx> gets a beer,<personx> is dehydrated,0.96453,2.44778,uncertified,wrong
+v0391,xAttr,densify_v2,<personx> has <personx>'s baby,<personx> is expectant,0.94877,0.41617,uncertified,wrong
+v0392,xIntent,cluster_v2,<personx> wants to take a pain pill,<personx> wants to take medicine,0.97367,3.14654,uncertified,wrong
+v0393,HasProperty,cluster_v2,africa,food,0.98346,8.16362,uncertified,wrong
+v0394,xReact,cluster_v2,<personx> is washing a dog.,<personx> is done,0.93241,1.73306,uncertified,wrong
+v0395,HasProperty,cluster_v2,pudding,white,0.96068,9.89793,uncertified,correct
+v0396,HasSubEvent,cluster_v2,speed through intersection,crash,0.99252,7.74429,uncertified,wrong
+v0397,oEffect,cluster_v2,<personx> find out which proof personY needs,<persony> Reads proof,0.98712,9.69339,uncertified,wrong
+v0398,oEffect,densify_v2,<personx> plays something at school,they practice for the next game,0.95757,2.24867,uncertified,wrong
+v0399,xIntent,densify_v2,<personx> shows clearly the something,<personx> wants to be informative,0.97734,3.11282,uncertified,correct
+v0400,xIntent,cluster_v2,<personx> drinks an entire bottle of whisky,<personx> wants to party,0.97396,3.2585,uncertified,correct 
+v0401,xAttr,cluster_v2,<personx> wants to a date,<personx> is seeking,0.96667,3.31869,uncertified,wrong
+v0402,HasProperty,densify_v2,humanity,without sense of purpose,0.96527,9.3624,uncertified,wrong
+v0403,HasSubEvent,cluster_v2,park out in the street,hit pedestrian,0.9773,6.72366,uncertified,wrong
+v0404,xAttr,densify_v2,<personx> lays eyes on fruit,<personx> is aware,0.94599,2.66256,uncertified,wrong
+v0405,xReact,densify_v2,<personx> stands <personx>'s ground,<personx> is powerful,0.9793,2.65043,uncertified,wrong
+v0406,xAttr,densify_v2,<personx> finds <persony> attractive,<personx> is Attracted,0.97564,3.14021,uncertified,wrong
+v0407,oEffect,cluster_v2,<personx> is open,<persony> gains knowlege,0.93628,9.26483,uncertified,correct
+v0408,xIntent,densify_v2,<personx> asks <persony> to dinner,<personx> wants to get to know the person,0.96275,3.82013,uncertified,correct
+v0409,oEffect,cluster_v2,<persony> is anxious about what x thinks of them or what x is planning to do,<persony> gets stressed,0.97975,5.9029,uncertified,wrong
+v0410,isFilledBy,cluster_v2,<personx> wants to make something,pizza,0.99084,12.77559,uncertified,correct
+v0411,oEffect,cluster_v2,<personx> can't talk.,<persony> tells <personx> to be quiet,0.96131,7.75077,uncertified,wrong
+v0412,xReact,cluster_v2,they think about something else to ask,<personx> is knowledgeable,0.97982,3.54422,uncertified,wrong
+v0413,xAttr,cluster_v2,<personx> is in control,<personx> is stubborn,0.93186,3.78108,uncertified,correct
+v0414,xReact,cluster_v2,<persony> replaces <personx>,<personx> is worthless,0.96483,2.46622,uncertified,correct
+v0415,HasProperty,cluster_v2,motel,seats,0.95782,6.31951,uncertified,wrong
+v0416,HasSubEvent,cluster_v2,fish,<personx> pukes,0.93293,7.23326,uncertified,wrong
+v0417,xAttr,densify_v2,<personx> feels left out,<personx> is discontent,0.94665,2.43439,uncertified,wrong
+v0418,oEffect,densify_v2,<personx> kills <persony>'s wife,She kills him,0.96857,8.43954,uncertified,wrong
+v0419,isFilledBy,cluster_v2,<personx> wants to buy something,jewelry,0.95318,13.27888,uncertified,correct
+v0420,xAttr,cluster_v2,<personx> is impatient,<personx> is hasty,0.95389,3.00509,uncertified,corect
+v0421,xReact,cluster_v2,<personx> wants to get out of bed,<personx> is ready to face the day,0.93317,3.80871,uncertified,correct
+v0422,HasSubEvent,cluster_v2,get discount from store,save us lot of money,0.97474,5.64409,uncertified,wrong
+v0423,xReact,densify_v2,<personx> makes pasta for dinner,<personx> is full stomach,0.9304,4.25874,uncertified,wrong
+v0424,xIntent,densify_v2,<personx> rests on <personx>'s knees,<personx> wants to rest up,0.94645,3.15989,uncertified,correct
+v0425,xAttr,densify_v2,<personx> hears <persony>'s laugh,<personx> is funny,0.96328,1.40397,uncertified,wrong
+v0426,xReact,cluster_v2,<persony> wants to help <personx> understand,<personx> is smarter,0.9632,4.74585,uncertified,wrong
+v0427,HasSubEvent,cluster_v2,measure ingrediants,<personx> mix ingredients,0.97633,7.36977,uncertified,wrong
+v0428,xReact,densify_v2,<personx> loses fifty pounds,<personx> is energetic,0.96029,2.17875,uncertified,correct
+v0429,oEffect,densify_v2,<personx> wants something to play with,<persony> have fun,0.97589,2.19729,uncertified,wrong
+v0430,oEffect,densify_v2,<personx> finds something <persony> wanted,<persony> takes whatever it is from <personx>,0.97094,9.17951,uncertified,correct
+v0431,xIntent,cluster_v2,<personx>'s mother forced him to dry off,<personx> wants to get out of the shower,0.94467,2.70464,uncertified,wrong
+v0432,HasSubEvent,cluster_v2,forget to turn off stove,<personx> burn food,0.98373,7.67841,uncertified,wrong
+v0433,xIntent,densify_v2,<personx> tries hard enough,<personx> wants to do its best,0.95205,2.88568,uncertified,correct
+v0434,HasProperty,densify_v2,constellation,seen at night in sky,0.95024,10.69651,uncertified,wrong
+v0435,HasSubEvent,cluster_v2,prepare gourmet meal,<personx> cooking odors,0.93871,8.37965,uncertified,wrong
+v0436,isFilledBy,densify_v2,<personx> also gave <persony> something,coins,0.99436,14.2023,uncertified,correct
+v0437,xAttr,cluster_v2,<persony> wants to give them more to do,<personx> is Hard working,0.93276,4.43562,uncertified,correct
+v0438,xIntent,cluster_v2,<personx> think of what to draw,<personx> wants to illustrate something,0.97148,3.16986,uncertified,correct
+v0439,HasProperty,densify_v2,people,good weather when go camping,0.9869,9.91378,uncertified,wrong
+v0440,xAttr,cluster_v2,<personx> wants to put on clean clothes,<personx> is disgusted,0.9355,1.15184,uncertified,wrong
+v0441,oEffect,densify_v2,<personx> snaps <persony>'s head,<persony> bleeds from X's assault.,0.95763,9.91853,uncertified,correct
+v0442,oEffect,cluster_v2,<persony> wants to be informed,<persony> is affected by the news.,0.95403,1.44438,uncertified,wrong
+v0443,oEffect,cluster_v2,<personx> want them to come back,<persony> returns,0.98771,8.11861,uncertified,wrong
+v0444,oEffect,cluster_v2,<personx> wonders if dangerious,<persony> alert to possible danger,0.94806,9.72446,uncertified,wrong
+v0445,xAttr,densify_v2,<personx> forgets <personx>'s homework,<personx> is unintelligent,0.96488,3.40484,uncertified,wrong
+v0446,HasSubEvent,cluster_v2,cook food,<personx> oven explodes,0.96603,8.22293,uncertified,wrong
+v0447,isFilledBy,cluster_v2,<personx> wants something,dog,0.93856,14.6222,uncertified,correct
+v0448,isFilledBy,densify_v2,<personx> takes something to court,a case,0.98537,5.94296,uncertified,correct
+v0449,xAttr,densify_v2,<personx> makes the call,<personx> is assertive,0.97761,2.94557,uncertified,correct
+v0450,oEffect,densify_v2,<personx> catches <persony> by the arm,<persony> gets hurt,0.96534,9.37036,uncertified,correct
+v0451,isFilledBy,densify_v2,<personx> gets something easily,a house,0.95241,9.46601,uncertified,correct
+v0452,xAttr,densify_v2,<personx> gives <persony> the means,<personx> is dependent,0.97065,1.84866,uncertified,wrong 
+v0453,xIntent,densify_v2,<personx> walks back home,<personx> wants to comes back to home,0.94052,3.13456,uncertified,wrong 
+v0454,xIntent,cluster_v2,<personx> wants to wait until next year to have a party,<personx> wants to stay young,0.95712,2.82302,uncertified,correct
+v0455,xIntent,densify_v2,<personx> eats sandwiches,<personx> wants to eat because they are hungry,0.94142,3.69324,uncertified,correct
+v0456,xIntent,cluster_v2,<personx> wants to stop worrying,<personx> wants to calm oneself,0.96444,3.58986,uncertified,correct
+v0457,xReact,cluster_v2,<personx> wants to hurt someone's feelings,<personx> is wrong,0.94651,2.06474,uncertified,wrong
+v0458,xIntent,cluster_v2,<personx> get patent,<personx> wants to be an entrepreneur,0.93604,3.03371,uncertified,correct
+v0459,HasSubEvent,cluster_v2,use oven to cook,<personx> burn food,0.98343,8.2401,uncertified,wrong
+v0460,xAttr,densify_v2,<personx> wakes up the next morning,<personx> is restful,0.95457,2.61409,uncertified,wrong
+v0461,xIntent,densify_v2,<personx> hires a trainer,<personx> wants to be fit,0.98313,3.33132,uncertified,correct
+v0462,xIntent,cluster_v2,<personx> wants to go into the room,<personx> wants to enter the room.,0.97021,3.18056,uncertified,wrong
+v0463,isFilledBy,densify_v2,<personx> brings these something together,stand,0.93617,14.04354,uncertified,wrong 
+v0464,oEffect,densify_v2,<personx> is a college professor,<persony> students write down notes,0.98736,9.94115,uncertified,correct
+v0465,HasProperty,densify_v2,turtle,kept in cage,0.95884,10.13147,uncertified,wrong 
+v0466,isFilledBy,densify_v2,<personx> gets something to college,a bus ticket,0.97997,9.48456,uncertified,correct
+v0467,HasSubEvent,cluster_v2,get loan,loans to repaid,0.99976,6.09525,uncertified,wrong
+v0468,xReact,cluster_v2,<personx> wants to ask follow up questions,"<personx> is inquisitive, because they want an answer.",0.93019,3.6676,uncertified,wrong
+v0469,xIntent,cluster_v2,<personx> wants to buy mom something nice,<personx> wants to show appreciation for mom,0.98297,3.13061,uncertified,correct
+v0470,isFilledBy,cluster_v2,<personx> wants to buy something,a car,0.99527,10.90133,uncertified,correct
+v0471,xReact,cluster_v2,<personx> wants to serve his country,<personx> is proud of his service,0.96173,4.56116,uncertified,wrong
+v0472,xAttr,densify_v2,<personx> looks in the fridge,<personx> is famished,0.93365,3.50909,uncertified,wrong 
+v0473,xReact,densify_v2,<personx> eats something for dinner,<personx> is full stomach,0.94628,3.56309,uncertified,wrong 
+v0474,HasSubEvent,cluster_v2,follow recipie,<personx> eating what cook,0.97263,7.69325,uncertified,wrong
+v0475,xIntent,cluster_v2,<personx> wants to test the tires,<personx> wants to usable tires,0.96436,3.68461,uncertified,wrong 
+v0476,xAttr,cluster_v2,<personx> celebrates Hanukkah.,<personx> is traditional,0.93398,3.53816,uncertified,correct
+v0477,xReact,densify_v2,<personx> is a very picky eater,<personx> is satiated,0.95319,4.00478,uncertified,wrong
+v0478,oEffect,cluster_v2,<personx> faces the bully,<persony> yell,0.96716,9.63976,uncertified,coreect
+v0479,oEffect,cluster_v2,<personx> provides safety to baby,<persony> Baby gets a ride home,0.95539,10.36418,uncertified,wrong
+v0480,HasProperty,densify_v2,nature,confident,0.96106,9.27058,uncertified,wrong
+v0481,xAttr,densify_v2,<personx> returns to <persony>'s homeland,<personx> is sentimental,0.94891,1.53655,uncertified,correct
+v0482,xReact,cluster_v2,<persony> is dominated,<personx> is controlled,0.99501,2.55457,uncertified,wrong
+v0483,HasSubEvent,cluster_v2,cover pan of food,<personx> turn on stove,0.95597,5.53044,uncertified,wrong
+v0484,isFilledBy,cluster_v2,<personx> have something to drink.,juice,0.98483,11.35403,uncertified,correct
+v0485,xIntent,densify_v2,<personx> buys something the other day,<personx> wants to spend his money,0.93581,3.50378,uncertified,wrong
+v0486,xReact,densify_v2,<personx> quickly ate,<personx> is dissatisfied,0.95903,2.21968,uncertified,wrong
+v0487,xIntent,densify_v2,<personx> studies something for years,<personx> wants to be competent,0.9733,2.88614,uncertified,correct
+v0488,xIntent,densify_v2,<personx> gets everything <persony> needed,<personx> wants to be good to persony,0.94701,3.86697,uncertified,correct
+v0489,xAttr,cluster_v2,<personx> wants to wear them,<personx> is dressy,0.95678,2.84602,uncertified,correct
+v0490,oEffect,densify_v2,<personx> holds <persony> tightly,<persony> hugs <personx> back,0.94887,8.28141,uncertified,correct
+v0491,xIntent,cluster_v2,<personx> wants to use knowledge to be better,<personx> wants to competent,0.95513,3.46476,uncertified,correct
+v0492,isFilledBy,cluster_v2,<personx> wants to give the thing to <persony>,tools,0.93526,13.75752,uncertified,wrong
+v0493,isFilledBy,cluster_v2,<personx> wants to slice something,the cake,0.97884,10.17231,uncertified,wrong
+v0494,isFilledBy,densify_v2,<personx> advances another something,cars,0.9876,13.64929,uncertified,correct
+v0495,oEffect,densify_v2,<personx> thinks <persony> was cute,<persony> smiles,0.97942,9.76184,uncertified,wrong 
+v0496,xIntent,densify_v2,<personx> loves <persony> back,<personx> wants to companionship,0.94072,3.27996,uncertified,wrong
+v0497,isFilledBy,cluster_v2,<personx> wants to eat something,donuts,0.99258,14.1057,uncertified,correct
+v0498,oEffect,densify_v2,<personx> loves to play,<persony> have fun,0.98725,0.95944,uncertified,wrong
+v0499,HasSubEvent,cluster_v2,season fish with lemon,<personx> wash up,0.96979,7.55001,uncertified,wrong
+v0500,xAttr,densify_v2,<personx> leaves <personx>'s bed,<personx> is ready,0.96146,0.68081,uncertified,wrong
+v0501,xReact,cluster_v2,<personx> is hurry to reach the office,<personx> is punctual in work.,0.94693,2.48451,uncertified,wrong
+v0502,isFilledBy,cluster_v2,<personx> decide to sell something,tools,0.98754,12.56346,uncertified,correct
+v0503,xAttr,cluster_v2,"<personx> is Bonding, affectionate",<personx> is Loving,0.93186,3.85596,uncertified,correct
+v0504,oEffect,cluster_v2,<personx> wants to educate others,The see X as a mentor,0.95487,9.28,uncertified,correct
+v0505,isFilledBy,densify_v2,<personx> gives something to <persony>'s parents,seeds,0.94612,14.60642,uncertified,correct
+v0506,xIntent,densify_v2,<personx> parts <persony>'s lips,<personx> wants to kiss the person,0.94796,3.62743,uncertified,correct
+v0507,HasSubEvent,cluster_v2,power the device,powering uses electricity,0.96366,6.53207,uncertified,wrong
+v0508,HasSubEvent,cluster_v2,they smile,<personx> happiness,0.97072,6.51812,uncertified,wrong
+v0509,xAttr,densify_v2,<personx> eats delicious food,<personx> is voracious,0.94491,3.62643,uncertified,wrong
+v0510,oEffect,cluster_v2,<persony> wants To talk to X,<persony> greets X,0.94411,6.34999,uncertified,correct
+v0511,xAttr,cluster_v2,<personx> wants to relax.,<personx> is easygoing,0.93651,3.27402,uncertified,correct
+v0512,xAttr,cluster_v2,<personx> wants to continue teasing <persony>,<personx> is sarcastic,0.96267,2.45675,uncertified,correct
+v0513,isFilledBy,densify_v2,<personx> brings these something together,muscles,0.98285,13.7064,uncertified,correct
+v0514,xReact,densify_v2,<personx> wears dirty clothes,<personx> is self conscious,0.9368,2.45975,uncertified,correct
+v0515,xIntent,densify_v2,<personx> wants to play,<personx> wants to not to be bored,0.96822,3.51645,uncertified,correct
+v0516,xIntent,cluster_v2,<personx> is appreciative,<personx> wants to good,0.93294,4.09947,uncertified,wrong
+v0517,oEffect,densify_v2,<personx> brings <persony>'s food,<persony> wonders why <personx> took their food,0.9338,9.77553,uncertified,correct
+v0518,xIntent,densify_v2,<personx> wants to go on vacation,<personx> wants to release stress,0.93334,2.96883,uncertified,correct
+v0519,xReact,densify_v2,<personx> makes something a reality,<personx> is joyful,0.94355,3.53156,uncertified,correct
+v0520,xReact,cluster_v2,<personx> be convinced with <persony>'s plan,<personx> is manipulated,0.9599,2.83804,uncertified,correct
+v0521,xIntent,densify_v2,<personx> eats good food,<personx> wants to satisfy their hunger,0.94605,2.68384,uncertified,correct
+v0522,HasProperty,densify_v2,bestseller,been written by author,0.99889,10.12486,uncertified,wrong
+v0523,isFilledBy,densify_v2,<personx> travels something to reach,a car,0.95752,9.64054,uncertified,correct
+v0524,isFilledBy,cluster_v2,<personx> pick something up,pens,0.99129,13.4992,uncertified,correct
+v0525,xIntent,densify_v2,<personx> writes short stories,<personx> wants to practice writing,0.97672,3.38304,uncertified,correct
+v0526,HasProperty,cluster_v2,sofa,couches,0.95286,7.53017,uncertified,wrong
+v0527,isFilledBy,cluster_v2,<personx> gets a new thing,socks,0.98949,13.61852,uncertified,correct
+v0528,xReact,cluster_v2,<personx> is ashamed,<personx> is discredited,0.96237,2.10108,uncertified,wrong
+v0529,xIntent,densify_v2,<personx> becomes a pilot,<personx> wants to be in the sky,0.9653,3.42888,uncertified,correct
+v0530,xReact,densify_v2,<personx> calls <persony>'s wife,<personx> is informed,0.9659,3.75894,uncertified,wrong
+v0531,HasProperty,densify_v2,one,alone,0.98776,6.56852,uncertified,wrong
+v0532,isFilledBy,densify_v2,<personx> offer every something,toy,0.98039,13.42449,uncertified,correct
+v0533,xIntent,cluster_v2,<personx> inhale deeply,<personx> wants to take in air,0.98347,3.26172,uncertified,correct
+v0534,xReact,cluster_v2,<personx> is anxious,<personx> is terrible,0.95022,3.64048,uncertified,correct
+v0535,isFilledBy,densify_v2,<personx> wants something new,a car,0.99671,10.3532,uncertified,wrong 
+v0536,xAttr,cluster_v2,<personx> is humorous,<personx> is lighthearted,0.94528,2.16554,uncertified,correct
+v0537,xAttr,cluster_v2,<personx> have dead to bury,<personx> is mournful,0.93218,1.73674,uncertified,correct
+v0538,xIntent,densify_v2,<personx> rids <personx>'s skateboard,<personx> wants to exercise,0.97457,2.94452,uncertified,correct
+v0539,isFilledBy,densify_v2,<personx> also gave <persony> something,gift cards,0.98927,14.00148,uncertified,correct
+v0540,HasProperty,cluster_v2,garbage,rubbish,0.97084,7.01948,uncertified,wrong
+v0541,xReact,cluster_v2,<personx> wants to listen to what persony has to say,<personx> is closer to persony,0.93597,4.48343,uncertified,wrong
+v0542,HasProperty,densify_v2,fish,found in lake,0.96091,10.43188,uncertified,wrong
+v0543,xAttr,densify_v2,<personx> gets an apartment,<personx> is motivated,0.96495,3.17905,uncertified,wrong
+v0544,xIntent,densify_v2,<personx> keeps <persony> company,<personx> wants to companionship,0.97328,3.37696,uncertified,correct
+v0545,HasProperty,cluster_v2,shoes,slippers,0.95668,6.50162,uncertified,wrong
+v0546,HasProperty,cluster_v2,metal,red,0.93,8.82282,uncertified,wrong
+v0547,isFilledBy,densify_v2,<personx> also gave <persony> something,fruit,0.99432,14.3023,uncertified,correct
+v0548,HasSubEvent,cluster_v2,cook food,<personx> might burn food,0.985,7.74521,uncertified,wrong
+v0549,HasProperty,cluster_v2,the closet,folders,0.93311,7.0425,uncertified,wrong
+v0550,xReact,cluster_v2,<personx> is happy.,<personx> won the lottery.,0.93998,2.40345,uncertified,correct 
+v0551,isFilledBy,densify_v2,<personx> gets something recently,a job,0.99356,9.656,uncertified,correct
+v0552,xIntent,cluster_v2,<personx> Gains money,<personx> wants to be richer,0.96323,3.12433,uncertified,correct
+v0553,xAttr,cluster_v2,<personx> gets full,<personx> is Hungry,0.93091,4.17584,uncertified,wrong 
+v0554,oEffect,cluster_v2,<personx> spends more money.,<persony> wants it spent well,0.95624,8.5495,uncertified,wrong
+v0555,xAttr,densify_v2,<personx> writes short stories,<personx> is passionate,0.94236,3.03434,uncertified,correct
+v0556,xAttr,cluster_v2,<personx> rents a garden plot,<personx> is a plant lover,0.93538,4.30031,uncertified,wrong 
+v0557,xIntent,cluster_v2,<personx> wants to meet the person,<personx> wants to be friend,0.93524,3.6174,uncertified,correct
+v0558,HasSubEvent,cluster_v2,stay healthy,<personx> getting fed,0.96274,7.33485,uncertified,wrong
+v0559,HasProperty,densify_v2,blood,blue,0.99069,9.71495,uncertified,wrong 
+v0560,xIntent,cluster_v2,<personx> wants to prune the plants,<personx> wants to maintain the plants.,0.97699,3.30615,uncertified,correct
+v0561,HasSubEvent,cluster_v2,measure ingredients,<personx> mix ingredients,0.96957,7.31768,uncertified,correct
+v0562,xReact,densify_v2,<personx> helps something along,<personx> is good for helping,0.93161,4.50598,uncertified,wrong
+v0563,xIntent,densify_v2,<personx> has ice cream,<personx> wants to be full.,0.96114,3.19785,uncertified,wrong 
+v0564,HasProperty,densify_v2,nature,plenty of rest,0.95473,9.07265,uncertified,wrong
+v0565,HasProperty,cluster_v2,keychain,keys,0.93422,8.71487,uncertified,wrong
+v0566,isFilledBy,cluster_v2,<personx> notices something is missing,shirts,0.96133,14.4454,uncertified,correct
+v0567,HasProperty,cluster_v2,a cat,animal,0.95615,7.20546,uncertified,wrong
+v0568,xIntent,cluster_v2,<personx> wants to cuddle with the dog,<personx> wants to take care of his pet,0.95694,3.09887,uncertified,correct
+v0569,xAttr,cluster_v2,<personx> wants to receive help,<personx> is helpless,0.97312,2.60395,uncertified,correct
+v0570,isFilledBy,cluster_v2,<personx> order the food,burger,0.97192,11.36065,uncertified,correct
+v0571,isFilledBy,densify_v2,<personx> brings these something together,conference,0.94873,13.5564,uncertified,correct
+v0572,HasProperty,densify_v2,satire,entertaining,0.97882,10.65296,uncertified,correct
+v0573,oEffect,densify_v2,<personx> sees <persony> ago,They confirm with personX that they also want to meet up again.,0.93764,10.27703,uncertified,wrong
+v0574,oEffect,cluster_v2,<personx> wants to brush the hair,<persony> styles hair,0.97045,8.60441,uncertified,correct
+v0575,oEffect,cluster_v2,<persony> wants to take the opportunity,<personx> used his opportunities,0.94407,2.47532,uncertified,wrong
+v0576,xIntent,cluster_v2,<personx> bring the flowers,<personx> wants to surprise wife for anniversary,0.94079,2.76099,uncertified,correct
+v0577,xIntent,cluster_v2,<personx> wants to catch up with <persony>,<personx> wants to talk to person,0.93784,3.92568,uncertified,correct
+v0578,xReact,densify_v2,<personx> wears something to school,<personx> is secure,0.96776,3.16414,uncertified,wrong 
+v0579,oEffect,cluster_v2,<persony> avoid talking about food,<persony> talk about weight gain,0.93119,5.25002,uncertified,wrong
+v0580,isFilledBy,densify_v2,<personx> also gave <persony> something,meat,0.93743,14.03881,uncertified,correct 
+v0581,isFilledBy,cluster_v2,<personx> wants to hand me something,gift,0.97907,13.7923,uncertified,correct
+v0582,xReact,cluster_v2,<persony> steps backward,<personx> is threatened,0.96295,2.09411,uncertified,wrong 
+v0583,xAttr,densify_v2,<personx> gets a text,<personx> is responsive,0.97143,2.39398,uncertified,correct
+v0584,xIntent,cluster_v2,<personx> is practicing his jump shot,<personx> wants to participate in a sport,0.9374,3.64181,uncertified,correct
+v0585,HasSubEvent,cluster_v2,burn dinner,<personx> clean up kitchen,0.97431,7.73722,uncertified,correct
+v0586,xReact,cluster_v2,<persony> (new wife) starts loving her husband,<personx> is in love,0.9927,3.87212,uncertified,wrong
+v0587,xAttr,cluster_v2,<personx> is Distraught,<personx> faints,0.95287,1.52505,uncertified,wrong
+v0588,HasProperty,cluster_v2,lose,food,0.97792,7.81435,uncertified,wrong
+v0589,xReact,densify_v2,<personx> wants to be the best,<personx> is determined to win,0.95897,3.55144,uncertified,correct
+v0590,xReact,cluster_v2,<personx> gets ready,<personx> is ready to face the day,0.95579,4.41969,uncertified,correct
+v0591,HasProperty,densify_v2,people,terminal illness,0.95624,8.90867,uncertified,wrong
+v0592,isFilledBy,densify_v2,<personx> builds a something on the site,a house,0.99654,12.02819,uncertified,correct
+v0593,HasProperty,cluster_v2,milk,sugar,0.98803,7.26711,uncertified,wrong
+v0594,xIntent,densify_v2,<personx> picks apples,<personx> wants to pick fruit from the tree,0.96015,3.76395,uncertified,correct
+v0595,xAttr,densify_v2,<personx> has a smile on <persony>'s face,<personx> is fun,0.96847,2.87213,uncertified,wrong
+v0596,xIntent,cluster_v2,<persony> wants to repair the device,<personx> wants to have something fixed,0.94635,2.93224,uncertified,correct
+v0597,xAttr,cluster_v2,<personx> forgets,<personx> is ditzy,0.95234,3.16924,uncertified,correct
+v0598,HasProperty,densify_v2,every person,body,0.93312,9.94857,uncertified,wrong
+v0599,oEffect,densify_v2,<personx> sees <persony> friends,<persony> says hello,0.94602,9.45893,uncertified,correct
+v0600,xReact,cluster_v2,<personx> wants to finish projects,<personx> is satisfaction,0.94276,4.22416,uncertified,wrong
+v0601,oEffect,densify_v2,<personx> loses <persony>'s temper,<persony> Y gets feelings hurt,0.95032,10.14734,uncertified,correct
+v0602,isFilledBy,densify_v2,<personx> comes something immediately,snacks,0.95892,13.57876,uncertified,wrong
+v0603,HasProperty,cluster_v2,learn,understanding from another person's experience,0.95438,7.77367,uncertified,correct
+v0604,oEffect,densify_v2,<personx> hangs around <persony>,<persony> learns about <personx>,0.94602,9.15801,uncertified,correct
+v0605,xReact,densify_v2,<personx> baths <personx>,<personx> is healthy,0.97052,1.68244,uncertified,wrong
+v0606,xAttr,cluster_v2,<personx> is Cruel,<personx> is vicious,0.94546,1.89823,uncertified,correct
+v0607,oEffect,cluster_v2,<persony> wants to X to be happy,<personx> was depressed,0.9328,2.97682,uncertified,wrong
+v0608,isFilledBy,cluster_v2,<personx> wants to catch the thing before it's too late,the bus,0.99153,11.80914,uncertified,correct
+v0609,xReact,densify_v2,<personx> has a big garden,<personx> is healthy,0.97527,1.79326,uncertified,wrong
+v0610,xIntent,cluster_v2,<personx> tries to read without glasses,<personx> wants to be able to see something clearly.,0.94006,4.28895,uncertified,correct
+v0611,xReact,densify_v2,<personx> borrows something on the credit,<personx> is in debt,0.97907,2.87501,uncertified,wrong
+v0612,xIntent,densify_v2,<personx> wants to make cookies,<personx> wants to make a treat,0.97082,3.51561,uncertified,correct
+v0613,isFilledBy,densify_v2,<personx> gets something out of the garage,a lawn mower,0.97541,11.37065,uncertified,correct
+v0614,xReact,cluster_v2,<personx> is temperamental,<personx> is angered,0.96776,1.59843,uncertified,wrong
+v0615,xReact,cluster_v2,<personx> breathes easier,<personx> is more relaxed,0.95218,3.45168,uncertified,correct
+v0616,isFilledBy,cluster_v2,<personx> wants to buy something,computer,0.96947,14.242,uncertified,correct
+v0617,xIntent,cluster_v2,<personx> gets a few hamburgers for him and his friends,<personx> wants to get something to eat,0.93061,3.70588,uncertified,correct
+v0618,xIntent,densify_v2,<personx> spends time with <persony>,<personx> wants to be entertained,0.94195,3.34539,uncertified,correct
+v0619,HasProperty,densify_v2,god,name,0.97975,9.26998,uncertified,wrong
+v0620,xIntent,cluster_v2,<personx> wants to reprimand a student,<personx> wants to punish,0.97657,3.16799,uncertified,corect
+v0621,xReact,cluster_v2,<personx> removes all suspicion,<personx> is right,0.93929,3.60668,uncertified,wrong 
+v0622,oEffect,cluster_v2,<persony> gets tired,<persony> faints from exhaustion,0.99462,4.08435,uncertified,correct
+v0623,HasProperty,cluster_v2,the kitchen,dishes,0.97983,7.32256,uncertified,wrong
+v0624,oEffect,densify_v2,<personx> gives <persony> detention,<persony> thinks about what they did wrong,0.9485,9.49259,uncertified,correct
+v0625,xIntent,cluster_v2,<personx> is Go getter,<personx> wants to be persistent,0.93862,3.23541,uncertified,wrong
+v0626,isFilledBy,cluster_v2,<personx> hits something,the ball.,0.99321,12.62912,uncertified,correct
+v0627,oEffect,cluster_v2,<persony> wants to encourage personX,<personx> cheers,0.94494,7.13759,uncertified,correct
+v0628,isFilledBy,cluster_v2,<personx> wants to utilize something,computer,0.96787,13.84488,uncertified,correct
+v0629,xAttr,cluster_v2,<personx> is excited,<personx> is Happy,0.93346,2.60601,uncertified,wrong
+v0630,xAttr,densify_v2,<personx> meets <personx>'s needs,<personx> is lucky,0.9541,2.73921,uncertified,wrong
+v0631,xIntent,cluster_v2,<personx> is civic,<personx> wants to be part of society,0.97106,3.36978,uncertified,correct
+v0632,oEffect,densify_v2,<personx> pays <persony>'s expenses,<persony> is paid in full,0.93699,4.15332,uncertified,correct
+v0633,oEffect,densify_v2,<personx> places <persony>'s hand,<persony> Y's hand is wet,0.96165,9.74193,uncertified,correct
+v0634,HasSubEvent,cluster_v2,a road block,people are impeded on the way,0.96642,7.17861,uncertified,correct
+v0635,HasProperty,densify_v2,rubber,recycled,0.93503,10.70985,uncertified,wrong
+v0636,xAttr,cluster_v2,<personx> lives alone,<personx> is disconnected,0.95578,0.86012,uncertified,correct
+v0637,HasProperty,densify_v2,denim,dyed,0.95877,11.10629,uncertified,wrong
+v0638,xIntent,cluster_v2,<personx> give personY CPR,<personx> wants to save the person,0.97758,3.36488,uncertified,correct
+v0639,oEffect,densify_v2,<personx> enters <persony> house,<persony> invites <personx> in,0.96672,7.82826,uncertified,correct
+v0640,isFilledBy,densify_v2,<personx> brings these something together,emotions,0.9427,13.24784,uncertified,correct
+v0641,xIntent,cluster_v2,<personx> is telling it all,<personx> wants to others to know something,0.94815,3.62339,uncertified,correct
+v0642,HasSubEvent,cluster_v2,prepare meal,<personx> oven explodes,0.93274,8.16266,uncertified,wrong
+v0643,xReact,densify_v2,<personx> complains to <persony>'s mother,<personx> is satisfied,0.93488,4.42493,uncertified,wrong
+v0644,HasProperty,cluster_v2,every town,presbytery,0.93159,8.9902,uncertified,wrong
+v0645,HasProperty,densify_v2,contest,over,0.95285,8.02348,uncertified,correct 
+v0646,HasSubEvent,cluster_v2,follow recipie,<personx> mix ingredients,0.96434,6.07297,uncertified,correct
+v0647,oEffect,cluster_v2,<persony>'s mouth is wired shut,<persony> growls,0.95509,6.61169,uncertified,wrong
+v0648,xAttr,densify_v2,<personx> bars <persony>'s way,<personx> is hostile,0.9641,2.82137,uncertified,correct
+v0649,HasSubEvent,cluster_v2,they eyes blink,<personx> their eyes water,0.96043,6.5486,uncertified,wrong

@@ -1,0 +1,16 @@
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.45.0
+accelerate>=0.20.0
+faiss-cpu>=1.7.0
+numpy>=1.24.0
+pandas>=2.0.0
+Pillow>=9.5.0
+datasets>=2.12.0
+PyYAML>=6.0
+tqdm>=4.65.0
+
+# For GPU FAISS, replace faiss-cpu with:
+#   faiss-gpu>=1.7.0
+# The Qwen2-VL evaluation notebooks additionally require:
+#   qwen-vl-utils

@@ -1,0 +1,201 @@
+id,head,tail,verdict
+m0000,<personx> gets a morphine drip,morphine,correct
+m0001,<personx> doesn't have a cellular connection.,cellular connection,correct
+m0002,<personx> loses the coat check stub,check stubs,correct
+m0003,<personx> wants to be a voyeur,voyeur,correct
+m0004,They check car websites online to look at deals.,car websites,correct
+m0005,<personx> western spittoon conveniently close,spittoon,correct
+m0006,<personx> loses contact lense,contact lense,correct
+m0007,<persony> doesn't approve of <personx>'s drinking habits in public.,drinking habit,correct
+m0008,<personx> wants to dry <persony>'s nails with a blowdryer/nail dryer,blowdryer,correct
+m0009,The gap has been blocked off by caution tape.,caution tape,correct
+m0010,<personx> put a winter jacket and cap on,winter jacket,correct
+m0011,<personx> gets migraines from computer screens,computer screen,correct
+m0012,<personx> closes the prayer books,prayer book,correct
+m0013,The dental office is close.,dental office,correct
+m0014,create a floor mat,floor mats,correct
+m0015,<personx> address and number is in the phone directory.,phone directory,correct
+m0016,The intersection is blocked by a semi truck.,semi truck,correct
+m0017,<personx> wants to push cart,push cart,correct
+m0018,<personx> falls after hitting pot hole,pot hole,wrong_sense
+m0019,have a motor vehicle rental business in,vehicle rental business,correct
+m0020,get a bag of sugar,bag of sugar,correct
+m0021,<personx> is a con artist,con artist,correct
+m0022,<personx> is wearing white gloves,white gloves,correct
+m0023,upside down as a step stool,step stool,correct
+m0024,containing artefacts,artefact,correct
+m0025,<personx> find a sperm donor,sperm donor,correct
+m0026,<personx> brings a medical bag to <persony>'s house,medical bag,correct
+m0027,use as boat achor,achor,spurious
+m0028,move a wheelbarrow,wheelbarrow,correct
+m0029,<personx> be working as an auctioneer,auctioneer,correct
+m0030,<personx> try jumping down like spiderman,spiderman,correct
+m0031,hold graham crackers,graham crackers,correct
+m0032,<personx> wants to take pictures in their graduation gown,graduation gown,correct
+m0033,use as a trivet,trivet,correct
+m0034,<personx> be on a amusement ride,amusement ride,correct
+m0035,<personx> is a bad card player.,card player,correct
+m0036,a hardhat,hardhat,correct
+m0037,<personx> takes an antacid,antacids,correct
+m0038,<personx> cleans the spill with club soda,club soda,correct
+m0039,buy a breeding mare,mare,correct
+m0040,<personx> performs reflexology,reflexology,correct
+m0041,<personx> Their mother won't purchase a repair kit.,repair kit,correct
+m0042,<personx> is topical,topicals,wrong_sense
+m0043,<personx> does not have hair ties,hair ties,correct
+m0044,<personx> is asked to hand in their test paper,test papers,correct
+m0045,<personx>'s friend accidentally dropped their bike lock key down a drain.,lock key,correct
+m0046,<personx>'s immigration case worker denied work visa,case worker,correct
+m0047,<personx> spends monetary funds,monetary funds,correct
+m0048,<personx> walks to the garbage bin,garbage bin,correct
+m0049,<personx> is organiser,organiser,correct
+m0050,<personx> wants to be a scholar,scholar,correct
+m0051,<personx> gets out a drum kit,drum kit,correct
+m0052,<persony> become rested after sitting on a barstool,barstools,correct
+m0053,use eyeliner on,eyeliner,correct
+m0054,<personx> wants to call their internet service provider and ask for help.,service provider,correct
+m0055,<personx> get duster,duster,correct
+m0056,<personx> offers <persony> the jumper cables,jumper cables,correct
+m0057,illuminate dashboard indicators,indicator,correct
+m0058,airplane hangar,hangar,correct
+m0059,<personx> checks their front porch for spiderwebs,spiderwebs,correct
+m0060,<persony> wants to get a doctors note,doctors note,correct
+m0061,list advertisers,advertiser,correct
+m0062,<personx> look in the yellow pages,yellow pages,correct
+m0063,<personx> Their room is on the second floor.,second floor,correct
+m0064,<personx> wants to push the lever down to turn it on,lever,correct
+m0065,<personx> got free gift voucher,vouchers,correct
+m0066,<personx> negotiates a new payment plan,payment plan,correct
+m0067,<personx> turn handlebar to steer,handlebar,correct
+m0068,<personx> wants to pick up their doggie bag which they left on the table.,doggie bag,correct
+m0069,<personx> falls into the swamp,swamp,correct
+m0070,<personx> is the joker's boss with a reputation for harshly criticizing subordinates.,joker,correct
+m0071,recycle for scrap metal,scrap metal,correct
+m0072,<personx> wants to have proper attire,proper attire,correct
+m0073,clamp pieces together after glueing,clamps,wrong_sense
+m0074,<personx> have heroine,heroine,correct
+m0075,<personx> put on sun glasses,sun glasses,correct
+m0076,<personx> Make slogan,slogan,correct
+m0077,<personx> is at the beach in summertime.,summertime,correct
+m0078,<personx> bathwater in the evening,bathwater,correct
+m0079,<personx> is auditor,auditor,correct
+m0080,<personx> does not live near the skunk population.,population,correct
+m0081,<personx> find the siccors,siccors,correct
+m0082,smash the pane,pane,correct
+m0083,<personx> is that he might be missing a possible avenue,avenue,correct
+m0084,<personx> write party invitations,party invitation,correct
+m0085,The electrician hasn't fixed the light switch yet.,electrician,correct
+m0086,<personx> feel a sharp pain,sharp pain,correct
+m0087,<personx> turn on the game controller,game controller,correct
+m0088,<personx> drinks some hot coffee,hot coffee,correct
+m0089,It isn't the first Saturday in November.,november,correct
+m0090,A clear schedule,cleared schedule,correct
+m0091,<personx> wants to get a hair brush made,hair brush,correct
+m0092,archery equipment,archery,correct
+m0093,<personx> is an authority figure.,authority figure,correct
+m0094,<personx> gets a big bill,big bill,correct
+m0095,<personx> ate an energy bar.,energy bars,correct
+m0096,<persony> Puts X on a pedestal,pedestal,correct
+m0097,<personx> wants to the fleet to stay together,fleet,correct
+m0098,<personx> wants to unlock door,unlocked door,wrong_sense
+m0099,<personx> smells freshness,freshness,correct
+m0100,<personx> was trained by monks,monk,correct
+m0101,<personx> is driving and their car stalls,stall,wrong_sense
+m0102,<personx> wants to study the lions behavior,lion,correct
+m0103,<personx> leaves bleach to long in hair,bleach,correct
+m0104,<personx> gets better paper towels,paper towel,correct
+m0105,<personx> wants to post the profile,profile,correct
+m0106,<personx> go outside to see if the mailman has arrived,mailman,correct
+m0107,<personx> set up the chess board,chess board,correct
+m0108,<personx> wants to shoot the shit,shit,wrong_sense
+m0109,<personx>'s parents will not let him out of the house in a lightning storm.,lightning,correct
+m0110,<personx> wants to get paper towel,paper towel,correct
+m0111,<persony> falls off cliff,cliff,correct
+m0112,<personx> moves to florida,florida,correct
+m0113,<personx> is social media maniac,maniac,correct
+m0114,<persony> print Missing Person Posters for <personx>,posters,correct
+m0115,<personx> wants to try out for their school basketball team,basketball team,correct
+m0116,collect tolls,toll,correct
+m0117,<persony> has a lipstick print on them,lipstick,correct
+m0118,<personx> is all <personx>'s allowance,allowance,correct
+m0119,<personx> drives to the swimming pool to meet up with others,swimming pool,correct
+m0120,<persony> took off ice skating.,ice skates,wrong_sense
+m0121,<persony> ran a red light with their car and <personx> is stuck at the light.,red light,correct
+m0122,haul wagon,wagon,correct
+m0123,<personx> connects to servers,server,correct
+m0124,bass fiddle,bass,correct
+m0125,He drinks red bull.,bull,wrong_sense
+m0126,<personx> wants to prevent sunburn,sunburn,correct
+m0127,<personx>'s counselor told them not to feel bad.,counselor,correct
+m0128,<personx> gift wraps the ring,gift wrap,wrong_sense
+m0129,He walks on the treadmill.,treadmill,correct
+m0130,<personx> buys a new dress,new dress,correct
+m0131,<personx> wants to wrap vines around the stakes,vine,correct
+m0132,<personx> turns the air conditioning unit on,unit,correct
+m0133,<personx>'s significant other misplaced the warranty,warranty,correct
+m0134,<personx> have xrays done,xray,correct
+m0135,<personx> drive to dance studio,studio,correct
+m0136,<personx> wants to replace old toaster,toaster,correct
+m0137,"<personx> wants to Attempt to minimize the odors that accompany flatulence (fanning, spraying air freshener, opening windows)",air freshener,correct
+m0138,<personx> has to go to the emergency room to be treated for sepsis,emergency room,correct
+m0139,<personx> was drafted to the war by uncle sam and is now void of emtoion,void,wrong_sense
+m0140,The receptionist refuses to take messages,receptionist,correct
+m0141,<personx> says that china is making war on the us,china,correct
+m0142,<personx> wants to go to a buffet,buffet,correct
+m0143,land on runway,runway,correct
+m0144,<personx>'s debit card gets skimmed,debit,correct
+m0145,<persony> wants to tell personx they appreciate filling in for them,filling,wrong_sense
+m0146,<personx> commits arson,arson,correct
+m0147,<personx> gather their school supplies,school supplies,correct
+m0148,<personx> has no video recorder.,recorder,correct
+m0149,<personx> is transparent,transparent,wrong_sense
+m0150,<personx> wants to graduate from school,graduate,correct
+m0151,<personx> wants to receive praise from his superiors,praise,correct
+m0152,<personx> wants to ask somebody for help,somebody,correct
+m0153,<personx> Cooks on the stove,stoves,correct
+m0154,<personx> wants to avoid getting skin cancer,cancer,correct
+m0155,<personx> wants to rich,riches,wrong_sense
+m0156,<personx> complains about getting bad reception,reception,correct
+m0157,<personx> has more confidence,confidence,correct
+m0158,<personx> doesn't have any transportation for 8 hours.,transportation1,correct
+m0159,<personx> is going to prison.,prison,correct
+m0160,<personx> lost the fortune in the stock market.,fortune,correct
+m0161,<personx> is worried about the danger,danger,correct
+m0162,<personx> is scared of asking a stupid question,stupid,wrong_sense
+m0163,<personx> wants to taste the recipe,recipes,correct
+m0164,<persony> Store owners process their records.,owner,correct
+m0165,<personx> wants to make donation,donations,correct
+m0166,<personx> wants to comfort <persony> some other way,comfort,wrong_sense
+m0167,<personx> wants to finish the course,course,correct
+m0168,<personx> loses mana in order to cast strength gain buff.,cast,wrong_sense
+m0169,<personx> leaves <persony>'s apartment,apartment,correct
+m0170,style properly,style,wrong_sense
+m0171,<personx> keeps track of their weight loss daily,track,wrong_sense
+m0172,deposit in their account,deposit,wrong_sense
+m0173,<personx> build up the courage to ask the other person out on a date,courage,correct
+m0174,<personx> wants to achieve quality of work,quality,correct
+m0175,<personx> grab soap,soap,correct
+m0176,<personx> moves <persony>'s furniture,furniture,correct
+m0177,The video store clerk didn't have an extra copy,clerk,correct
+m0178,<persony> throws the suitcase at <personx>,suitcase,correct
+m0179,shade grass,shades,wrong_sense
+m0180,<personx> is living alone in the antarctic and has no communication.,communication,correct
+m0181,find the correct entrance,entrance,correct
+m0182,<personx> steps on his scale to weigh himself,scale,correct
+m0183,<personx> is wearing safety gear.,safety,wrong_sense
+m0184,<personx> frames the picture to hang on the wall,walls,correct
+m0185,<persony> wants to find another way past,past,wrong_sense
+m0186,He is a public servant.,public,wrong_sense
+m0187,<personx> incurs debt,debt,correct
+m0188,<personx> wants To have options,options,correct
+m0189,<personx> Love oceans,ocean,correct
+m0190,<personx> wants to comfort Y,comfort,wrong_sense
+m0191,<personx> checks social media,media,correct
+m0192,<personx> hate crimes,crime,correct
+m0193,<personx> wants to help their grandma,grandma,correct
+m0194,"<personx> can't afford moving fees, such as security deposits and moving trucks.",deposit,correct
+m0195,The oven is too small.,small,wrong_sense
+m0196,hope for peace,peace,correct
+m0197,<personx> doesn't know how to get in touch with <persony>'s friends and family.,friends and family,correct
+m0198,<personx> put the clothes in the dryer,dryer,correct
+m0199,<personx> wants to Get a reward from <persony>,reward,correct

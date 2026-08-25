@@ -1,0 +1,29 @@
+# MAGIC-VQA default configuration.
+# Override any value from the CLI with: --override section.key=value
+
+# CLIP (embedding) and BLIP-2 (captioning) encoders
+encoder:
+  clip_model_id: "openai/clip-vit-large-patch14"   # CLIP model for text/image embeddings
+  blip2_model_id: "Salesforce/blip2-opt-2.7b"      # BLIP-2 model for image captioning
+  device: "cuda"                                    # "cuda" or "cpu"
+  embedding_dim: 768                                # CLIP projection dimension
+  use_fp16: true                                    # half precision on GPU
+
+# Cognitive-Aware Retrieval (FAISS + ATOMIC2020)
+retrieval:
+  index_path: "data/atomic_clip.index"   # FAISS index built by build_atomic_index.py
+  metadata_path: "data/id2text.csv"      # id-to-text metadata built alongside the index
+  k_retrieve_per_stage: 500              # FAISS candidates fetched per cognitive stage
+  k_final_per_stage: 3                   # facts kept per cognitive stage
+  tau: 0.05                              # similarity threshold
+  chain_boost: 0.5                       # spreading-activation boost factor
+  alpha: 0.6                             # query interpolation weight (original vs context)
+
+# Answer VLM (used by the evaluation notebooks / inference scripts)
+vlm:
+  model_id: "Qwen/Qwen2-VL-7B-Instruct"
+  max_new_tokens: 256
+  temperature: 0.3
+  device: "cuda:0"
+  torch_dtype: "float16"
+  hf_token: ""
