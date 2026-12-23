@@ -158,11 +158,14 @@ class CLIPTextEmbedder:
 
 def embed_dataframe(embedder: CLIPTextEmbedder, df: pd.DataFrame, batch_size: int) -> np.ndarray:
     """Embed all sentences in the dataframe in batches."""
-    chunks = []
+    dim = embedder.model.config.projection_dim
+    embeddings = np.empty((len(df), dim), dtype=np.float32)
+
     for i in tqdm(range(0, len(df), batch_size), desc="Embedding ATOMIC"):
         texts = df["text"].iloc[i:i + batch_size].tolist()
-        chunks.append(embedder.embed(texts))
-    return np.vstack(chunks)
+        embeddings[i:i + batch_size] = embedder.embed(texts)
+
+    return embeddings
 
 
 def main():
@@ -193,11 +196,14 @@ def main():
 
     raw = load_triplets(args.data_dir)
     df = verbalize(raw)
+    del raw
 
     embeddings = embed_dataframe(embedder, df, args.batch_size)
+    del embedder
 
     index = faiss.IndexFlatIP(embeddings.shape[1])
     index.add(embeddings)
+    del embeddings
     print(f"[INFO] FAISS index size: {index.ntotal}")
 
     faiss.write_index(index, index_path)
